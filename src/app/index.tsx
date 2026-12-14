@@ -9,11 +9,11 @@ export default function index() {
       <Link href="/hello" style={styles.link}>1. Hello Native</Link>
       <Link href="/counter" style={styles.link}>2. Counter (useState)</Link>
       <Link href="/greet" style={styles.link}>3. Greet (Textinput)</Link>
-      <Link href="/studentlist" style={styles.link}>4. Student List (FlatList)</Link>
+      <Link href="/list" style={styles.link}>4. Student List (FlatList)</Link>
       <Link href="/studentapi" style={styles.link}>5. Student จาก API</Link>
       <Link href="/profile" style={styles.link}>6. Profile</Link>
-      <Link href="/list" style={styles.link}>7. List</Link>
-      <Link href="/recipes" style={styles.link}>8. Recipes</Link>
+      <Link href="/recipes" style={styles.link}>7. Recipes</Link>
+      <Link href="/shop" style={styles.link}>8.Shop</Link>
     </View>
   )
 }
